@@ -1,16 +1,10 @@
-let a=[2,8,10,23,7];
-let valori_inferiori=[];
-let m=a.reduce((acc,n)=>{
-acc+=n
-let media= acc/a.length;
-for(let i=0;i<a.length;i++){
-if(a[i]<media){
-valori_inferiori[i]=a[i];
-}
-}
-return(media);
+let arr=[3,5,8,10,23,45,15,54,32]
+let len= arr.length
+let somma =arr.reduce((acc,n)=>{
+acc+=n;
+return(acc);
 })
-
-console.log(m);
-console.log(valori_inferiori);
-console.log(valori_inferiori.length);
+console.log(`La media dell'array è ${(somma/len).toFixed(3)}`);
+let valori_minori_media=arr.filter((el)=> el<(somma/len));
+console.log(valori_minori_media);
+console.log(`I valori inferiori alla media sono ${valori_minori_media.length}`)
